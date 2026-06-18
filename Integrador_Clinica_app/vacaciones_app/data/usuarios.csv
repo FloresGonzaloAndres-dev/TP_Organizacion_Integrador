@@ -1,0 +1,9 @@
+usuario,password,nombre,cargo,dias_disponibles
+jperez,1234,Juan Perez,Dentista,15
+lrodriguez,1234,Laura Rodriguez,Dentista,18
+ctorres,1234,Carlos Torres,Dentista,4
+agomez,1234,Ana Gomez,Radiologo,20
+fdiaz,1234,Fernando Diaz,Radiologo,14
+ncruz,1234,Nicolas Cruz,Radiologo,10
+mlopez,1234,Maria Lopez,Recepcionista,10
+svega,1234,Sofia Vega,Recepcionista,16
